@@ -1,0 +1,136 @@
+{
+  "n": 24,
+  "test_offset": 112,
+  "run": {
+    "model": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+    "split": "test",
+    "limit": 24,
+    "offset": 112,
+    "budget": 256,
+    "batch_size": 24,
+    "cache": "static",
+    "chat": false,
+    "short": false,
+    "resume": false,
+    "output": "start.jsonl",
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "torch": "2.14.1+cu126",
+    "python": "3.11.14",
+    "seed": 42,
+    "resumed_rows": 0,
+    "adapter_sha256": "bf7fa0f709458d4d0468c4561ff9ce3530e78c92190e25bb259ef19b00aafdbf",
+    "peak_allocated_bytes": 1440038400,
+    "peak_reserved_bytes": 1566572544
+  },
+  "training": {
+    "Continued SFT": {
+      "stage": "sft",
+      "model": "Qwen/Qwen2.5-0.5B",
+      "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "limit": 500,
+      "steps": 400,
+      "seed": 42,
+      "completion_length": 192,
+      "max_seconds": 150.0,
+      "learning_rate": 1e-05,
+      "train_seconds": 152.68422199999986,
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "peak_allocated_bytes": 2893123584,
+      "peak_reserved_bytes": 13973323776,
+      "train_examples": 500,
+      "optimizer_steps": 76,
+      "timed_loop_seconds": 152.28137720000086,
+      "initial_adapter_sha256": "bf7fa0f709458d4d0468c4561ff9ce3530e78c92190e25bb259ef19b00aafdbf",
+      "final_adapter_sha256": "6fcb38b4025bb036f38a9172fb2a198e5fe92e29a3dd688b942f67229af2558b",
+      "processed_tokens": 123710.0
+    },
+    "GRPO": {
+      "stage": "grpo",
+      "model": "Qwen/Qwen2.5-0.5B",
+      "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+      "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+      "limit": 500,
+      "steps": 400,
+      "seed": 42,
+      "completion_length": 192,
+      "max_seconds": 150.0,
+      "learning_rate": 1e-05,
+      "train_seconds": 152.14431150000019,
+      "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+      "peak_allocated_bytes": 2569261568,
+      "peak_reserved_bytes": 5314183168,
+      "train_examples": 500,
+      "optimizer_steps": 9,
+      "timed_loop_seconds": 151.6877913999997,
+      "initial_adapter_sha256": "bf7fa0f709458d4d0468c4561ff9ce3530e78c92190e25bb259ef19b00aafdbf",
+      "final_adapter_sha256": "7e698d7953e743eae29e30db107a6bd01258a6d5dd321d9788e7150945c5fc93",
+      "processed_tokens": 6887.0,
+      "mean_zero_variance_group_rate": 0.5555555555555556,
+      "mean_rollout_reward": 0.2777777777777778
+    }
+  },
+  "metrics": [
+    {
+      "method": "Starting SFT",
+      "n": 24,
+      "correct": 8.0,
+      "accuracy": 0.3333333333333333,
+      "mean_tokens": 144.83333333333334,
+      "truncation_rate": 0.08333333333333333,
+      "parse_rate": 0.875,
+      "accuracy_delta": 0.0,
+      "paired_accuracy_ci": [
+        0.0,
+        0.0
+      ]
+    },
+    {
+      "method": "Continued SFT",
+      "n": 24,
+      "correct": 7.0,
+      "accuracy": 0.2916666666666667,
+      "mean_tokens": 143.25,
+      "truncation_rate": 0.08333333333333333,
+      "parse_rate": 0.9166666666666666,
+      "accuracy_delta": -0.04166666666666663,
+      "paired_accuracy_ci": [
+        -0.16666666666666666,
+        0.08333333333333333
+      ]
+    },
+    {
+      "method": "GRPO",
+      "n": 24,
+      "correct": 6.0,
+      "accuracy": 0.25,
+      "mean_tokens": 145.79166666666666,
+      "truncation_rate": 0.041666666666666664,
+      "parse_rate": 0.9166666666666666,
+      "accuracy_delta": -0.08333333333333331,
+      "paired_accuracy_ci": [
+        -0.25,
+        0.08333333333333333
+      ]
+    }
+  ],
+  "grpo_vs_continued_sft": {
+    "accuracy_delta": -0.041666666666666685,
+    "paired_accuracy_ci": [
+      -0.125,
+      0.0
+    ]
+  },
+  "terminated_unparsed_for_review": [
+    {
+      "arm": "Starting SFT",
+      "problem_id": "179c56c92d0315a4"
+    },
+    {
+      "arm": "GRPO",
+      "problem_id": "179c56c92d0315a4"
+    }
+  ]
+}

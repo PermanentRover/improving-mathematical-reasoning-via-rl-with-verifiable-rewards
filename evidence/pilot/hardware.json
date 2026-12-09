@@ -1,0 +1,20 @@
+{
+  "base": {
+    "median_batch_seconds": 14.979849450000074,
+    "total_batch_seconds": 118.5559759000007,
+    "peak_allocated_bytes": 1107962368,
+    "peak_reserved_bytes": 1260388352
+  },
+  "sft": {
+    "median_batch_seconds": 20.419069400000808,
+    "total_batch_seconds": 162.00382249999893,
+    "peak_allocated_bytes": 1201247232,
+    "peak_reserved_bytes": 1400897536
+  },
+  "grpo": {
+    "median_batch_seconds": 30.041499300000396,
+    "total_batch_seconds": 233.72077920000265,
+    "peak_allocated_bytes": 1201247232,
+    "peak_reserved_bytes": 1400897536
+  }
+}

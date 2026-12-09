@@ -1,0 +1,8 @@
+{
+  "accuracy_change": 0.03125,
+  "accuracy_change_ci": [
+    -0.03125,
+    0.09375
+  ],
+  "mean_token_change": 6.78125
+}

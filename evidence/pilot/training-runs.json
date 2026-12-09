@@ -1,0 +1,39 @@
+{
+  "sft": {
+    "stage": "sft",
+    "model": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+    "limit": 500,
+    "steps": 64,
+    "seed": 42,
+    "completion_length": 192,
+    "train_seconds": 405.65700769999967,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "peak_allocated_bytes": 2893123584,
+    "peak_reserved_bytes": 13973323776,
+    "train_examples": 500,
+    "adapter_model_sha256": "bf7fa0f709458d4d0468c4561ff9ce3530e78c92190e25bb259ef19b00aafdbf",
+    "logged_num_tokens": 104302.0
+  },
+  "grpo": {
+    "stage": "grpo",
+    "model": "Qwen/Qwen2.5-0.5B",
+    "revision": "060db6499f32faf8b98477b0a26969ef7d8b9987",
+    "dataset_revision": "740312add88f781978c0658806c59bc2815b9866",
+    "limit": 500,
+    "steps": 20,
+    "seed": 42,
+    "completion_length": 192,
+    "train_seconds": 308.1677516,
+    "gpu": "NVIDIA GeForce RTX 4060 Laptop GPU",
+    "peak_allocated_bytes": 2577963520,
+    "peak_reserved_bytes": 7748976640,
+    "train_examples": 500,
+    "adapter_model_sha256": "1f1b1d410047609dd9a0044ac5ec15bc7e49235e7946f6ac15f5a42e9b5652ba",
+    "logged_num_tokens": 15686.0,
+    "mean_rollout_reward": 0.2875,
+    "mean_zero_variance_group_fraction": 0.5,
+    "mean_rollout_length": 111.825
+  }
+}

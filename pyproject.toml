@@ -1,0 +1,20 @@
+[project]
+name = "improving-mathematical-reasoning-via-rl-with-verifiable-rewards"
+version = "0.1.0"
+description = "Improving Mathematical Reasoning via RL with Verifiable Rewards"
+requires-python = ">=3.10"
+dependencies = ["datasets>=3,<5", "transformers>=4.51,<5", "torch>=2.4,<3", "numpy>=1.26,<3", "matplotlib>=3.8,<4"]
+
+[project.optional-dependencies]
+train = ["trl>=0.18,<0.27", "peft>=0.15,<1", "accelerate>=1.5,<2"]
+test = ["pytest>=8,<10"]
+
+[build-system]
+requires = ["setuptools>=75"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+math_posttraining = ["prior_test_ids.json"]

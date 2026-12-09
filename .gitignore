@@ -1,0 +1,25 @@
+# Python cache
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# Environment
+.venv/
+venv/
+.env
+
+# Experiment outputs
+result/
+results/
+checkpoints/
+wandb/
+outputs/
+logs/
+
+# Model weights
+*.pt
+*.pth
+*.safetensors
+
+# Jupyter Notebook cache
+.ipynb_checkpoints/
